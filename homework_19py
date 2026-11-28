@@ -1,0 +1,113 @@
+#tapsrma-1
+login = "admin"
+
+if login == "admin":
+    print("Xosh keldińiz!")
+else:
+        print("Login qáte!")
+
+#tapsrma-2
+num = -15
+
+if num > 0:
+    print("Ulken")
+elif num < 0:
+    print("Kishi")
+else:
+    print("Nol")
+
+#tapsrma3
+num = 24
+
+if num % 2 == 0:
+    print("Jup san")
+else:
+    print("Taq san")
+        
+#tapsrma-4
+age = 16
+
+if age <= 12:
+    print("Bala")
+elif age <= 17:
+    print("Jas ospirim")
+elif age <= 59:
+    print("Ulken")
+else:
+    print("Kekse")    
+
+#tapsrma-5
+
+txt = "Programming"
+
+if len(txt) > 10:
+    print("Uzın tekst")
+elif len(txt) > 5:
+    print("Ortasha tekst")
+else:
+    print("Qısqa tekst")
+
+#homework-6
+temp = 28
+
+if temp < 0:
+    print("Suwıq")
+elif temp <= 20:
+    print("Salqın")
+elif temp <= 35:
+    print("Jıllı")
+else:
+    print("Issı")
+
+#homework-7
+
+fruits = ["Olma", "Anor", "Uzum", "Banan"]
+
+if len(fruits) > 5:
+    print("Kóp element")
+elif len(fruits) >= 3:
+    print("Ortasha")
+else:
+    print("Kem element") 
+
+#homework-8
+
+parol = "python12345"
+
+if len(parol) > 12:
+    print("Kúshti parol")
+elif len(parol) > 8:
+    print("Ortasha parol")
+else:
+    print("Kúshsiz parol")       
+
+#homework-9
+numbers = [10, 20, 30, 15]
+
+total = sum(numbers)
+
+if total > 100:
+    print("Ulken")
+elif total > 50:
+    print("Ortasha")
+else:
+    print("Kishi qosındı")
+#homeowork-13
+numbers = [2, 5, 8, 11, 14]
+
+for num in numbers:
+   if num % 2 == 0:
+         print(num, "- Jup")
+   else:
+         print(num, "- Taq") 
+
+#homework-14
+numbers = [10, -5, 0, 25, -8]
+
+for num in numbers:
+    if num > 0:
+            print(num, "- Musbat")
+    elif num < 0:
+            print(num, "- Manfiy")
+    else:
+            print(num, "- Nol")         
